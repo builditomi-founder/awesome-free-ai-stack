@@ -93,7 +93,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 | [OVHcloud AI Endpoints](https://endpoints.ai.cloud.ovh.net) | 🟢 Free | Try catalog models anonymously, no key | A few requests/min per IP | ✅ | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` |
 | [AI Horde](https://aihorde.net) | 🟢 Free | Volunteer-run text and image generation, no account | Queue-based, no SLA | ✅ | `https://oai.aihorde.net/v1` |
 | [Fireworks AI](https://fireworks.ai) | 🎁 One-time | Starter credit for serverless open models | Low limits until a card is added | ✅ | `https://api.fireworks.ai/inference/v1` |
-| [Arka API](https://arka.builditomi.com/keys) | 🎁 One-time | 1,000,000 free tokens of arka-1.2-max (262,144-token context, text and image input, tool calling, JSON mode, streaming); zero data retention | Given once per account, does not renew; then $0.10 / $0.40 per million input / output tokens | ✅ | `https://api.builditomi.com/v1` |
+| [Arka API](https://arka.builditomi.com/keys) | 🎁 One-time | 1,000,000 free tokens of arka-1.3-max (262,144-token context, text, image and speech input, tool calling, JSON mode, streaming); zero data retention | Given once per account, does not renew; then $0.10 / $0.40 per million input / output tokens | ✅ | `https://api.builditomi.com/v1` |
 | [Scaleway Generative APIs](https://www.scaleway.com/en/generative-apis/) | 🎁 One-time | EU-hosted open models with free starter tokens | Billing account required | 💳 | `https://api.scaleway.ai/v1` |
 
 ## 👩‍💻 Coding agents & IDEs
